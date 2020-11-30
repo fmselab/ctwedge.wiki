@@ -4,9 +4,13 @@ To add a new module to the framework, open Eclipse and go to:
 
 `File ⇒ New ⇒ New Project`
 
-![New Project](images/01-newProject.png)
+<p align="center">
+<img src="images/01-newProject.png">
+</p>
 
-![New Project Location](images/02-newProjectLocation_v2.png)
+<p align="center">
+<img src="images/02-newProjectLocation_v2.png">
+</p>
 
 Put as project name the name of the generator with the complete package, which will be:
 `ctwedge.generator.<generator-name>`.
@@ -15,7 +19,9 @@ Uncheck “use default location”, and click on “Browse” to choose the desi
 
 The default file system will open (in this case Windows File Manager).
 
-![New Project Location Creation](images/03-newProjectLocationCreation.png)
+<p align="center">
+<img src="images/03-newProjectLocationCreation.png">
+</p>
 
 Go to the section with all generators and create a new folder named as the project, i.e. with
 package + full name: 
@@ -25,7 +31,9 @@ Select the folder you just created.
 
 Leave the other options unchanged and click next.
 
-![New Project Add Test Folder](images/04-newProjectAddTestFolder_v2.png)
+<p align="center">
+<img src="images/04-newProjectAddTestFolder_v2.png">
+</p>
 
 On the last page, select the "Create new source folder" command to create the "test" folder.  
 This will be useful not only for the organization of the project but also for the correct
@@ -40,7 +48,9 @@ From here you will choose:
 
 This will generate all the necessary structure for both plug-ins and Maven.
 
-![Project Convert To](images/05-convertTo.png)
+<p align="center">
+<img src="images/05-convertTo.png">
+</p>
 
 During the conversion to Maven project you will be asked to specify Group Id, Artifact Id,
 Version and Packaging.
@@ -51,6 +61,8 @@ Enter the following:
 - `1.0.0-SNAPSHOT`
 - `jar`
 
-![Maven Steup](images/06-mavenSetup.png)
+<p align="center">
+<img src="images/06-mavenSetup.png">
+</p>
 
 Finally, click on finish.

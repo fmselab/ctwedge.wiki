@@ -21,7 +21,9 @@ As imported packages add:
 
 Obviously import all other generator-specific dependencies.
 
-![Dependencies](images/07-dependencies.png)
+<p align="center">
+<img src="images/07-dependencies.png">
+</p>
 
 At this point the generator class can be created. This must be done through the Eclipse
 project explorer menu, adding a new package to the “src” folder and then creating a new
@@ -30,7 +32,9 @@ class inside that package.
 The package name is the same as always: 
 `ctwedge.generator.<generator-name>`
 
-![Class](images/08-class.png)
+<p align="center">
+<img src="images/08-class.png">
+</p>
 
 The generator will have to extend the ICTWedgeTestGenerator superclass.   
 ICTWedgeTestGenerator forces to extend the getTestSuite() method: it takes as input a
@@ -54,11 +58,15 @@ select `add a new generator`.
 
 The options to set for the plug-in are as follows:
 
-![Exstension Detail](images/09-extensionDetail.png)
+<p align="center">
+<img src="images/09-extensionDetail.png">
+</p>
 
 Of which GeneratorPrototype accepts a Java class, so it can be chosen using the Browse button by opening the following interface:
 
-![Exstension Select](images/10-extensionSelect.png)
+<p align="center">
+<img src="images/10-extensionSelect.png">
+</p>
 
 The other parameters are strings.
 After these steps, the instance of the class that extends the `ICTWedgeTestGenerator` interface will
