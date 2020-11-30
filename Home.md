@@ -5,6 +5,6 @@ to connect it to the plug-in system and to make it visible to the benchmark func
 
 
 ## Indice
-* [Requirements]()
-* [Adding a new module]()
-* [Dependencies and plug-in definition]()
+* [Requirements](https://github.com/fmselab/ctwedge/wiki/Requirements)
+* [Adding a new module](https://github.com/fmselab/ctwedge/wiki/NewModule)
+* [Dependencies and plug-in definition](https://github.com/fmselab/ctwedge/wiki/Plugin)

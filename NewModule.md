@@ -4,7 +4,7 @@ To add a new module to the framework, open Eclipse and go to:
 
 `File ⇒ New ⇒ New Project`
 
-![New Project](images/01-newProject.png01-newProject.png)
+![New Project](images/01-newProject.png)
 
 ![New Project Location](images/02-newProjectLocation_v2.png)
 
