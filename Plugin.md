@@ -33,7 +33,7 @@ The package name is the same as always:
 `ctwedge.generator.<generator-name>`
 
 <p align="center">
-<img src="images/08-class.png">
+<img src="images/08-class_v2.jpg">
 </p>
 
 The generator will have to extend the ICTWedgeTestGenerator superclass.   
