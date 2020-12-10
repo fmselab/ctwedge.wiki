@@ -2,7 +2,7 @@
 
 The following guide assumes that the source code has already been retrieved from the
 CTWedge Github page (https://github.com/fmselab/ctwedge) and Eclipse has already been
-setted for this project, as described on this GitHub document:
+set for this project, as described on this GitHub document:
 
 https://github.com/fmselab/ctwedge/blob/master/docs/developer.md
 
