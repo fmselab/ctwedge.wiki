@@ -5,11 +5,11 @@ To add a new module to the framework, open Eclipse and go to:
 `File ⇒ New ⇒ New Project`
 
 <p align="center">
-<img src="images/01-newProject.png">
+<img src="images/new_module/01-newProject.png">
 </p>
 
 <p align="center">
-<img src="images/02-newProjectLocation_v2.png">
+<img src="images/new_module/02-newProjectLocation_v2.png">
 </p>
 
 Put as project name the name of the generator with the complete package, which will be:
@@ -20,7 +20,7 @@ Uncheck “use default location”, and click on “Browse” to choose the desi
 The default file system will open (in this case Windows File Manager).
 
 <p align="center">
-<img src="images/03-newProjectLocationCreation.png">
+<img src="images/new_module/03-newProjectLocationCreation.png">
 </p>
 
 Go to the section with all generators and create a new folder named as the project, i.e. with
@@ -32,7 +32,7 @@ Select the folder you just created.
 Leave the other options unchanged and click next.
 
 <p align="center">
-<img src="images/04-newProjectAddTestFolder_v2.png">
+<img src="images/new_module/04-newProjectAddTestFolder_v2.png">
 </p>
 
 On the last page, select the "Create new source folder" command to create the "test" folder.  
@@ -49,7 +49,7 @@ From here you will choose:
 This will generate all the necessary structure for both plug-ins and Maven.
 
 <p align="center">
-<img src="images/05-convertTo.png">
+<img src="images/new_module/05-convertTo.png">
 </p>
 
 During the conversion to Maven project you will be asked to specify Group Id, Artifact Id,
@@ -62,7 +62,7 @@ Enter the following:
 - `jar`
 
 <p align="center">
-<img src="images/06-mavenSetup.png">
+<img src="images/new_module/06-mavenSetup.png">
 </p>
 
 Finally, click on finish.
