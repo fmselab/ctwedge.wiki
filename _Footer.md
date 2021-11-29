@@ -1,1 +1,1 @@
-© Edoardo Crippa
+© Edoardo Crippa - Angelo Gargantini  - Marco Radavelli
