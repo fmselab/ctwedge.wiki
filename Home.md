@@ -5,7 +5,7 @@
 
 ## Index
 * [Usage](https://github.com/fmselab/ctwedge/wiki/Usage)
-* [CTWedge grammar]
+* [Grammar](https://github.com/fmselab/ctwedge/wiki/Grammar)
 * [Developement](https://github.com/fmselab/ctwedge/wiki/Developer)
 * [Add a new Generator](https://github.com/fmselab/ctwedge/wiki/AddingNewGenerator)
 	* [Requirements](https://github.com/fmselab/ctwedge/wiki/Requirements)
